@@ -2,8 +2,12 @@ Welcome to the SimpleLexica.jl wiki!
 
 ## Searching
 
-Possible lexicon-specific search functionality:
+Possible strategy for search:
 
-- search lemmata only.  Tidied list?  Remove `-`, digits and punctuation for pure alphabetic search
-- greek searching: create parallel content with accents stripped to search on
+- generate a simplified/normalized version of a lexicon
+- `search` keeps simplified and full lexicon in sync: search on one, return results from the other
+- `search` accepts 1 or 2 lexicon parameters; if only 1, autogenerates simplified lexicon
+
+
+
 
